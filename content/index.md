@@ -1,3 +1,7 @@
+---
+title: Dashboard
+---
+
 ### Saim Maqsood | Security Research & Practical Labs
 
 > Building practical cybersecurity knowledge through authorized security testing, technical research, and evidence-based documentation.
