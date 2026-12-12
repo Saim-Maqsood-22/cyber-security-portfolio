@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: Saim-Maqsood-22.github.io/Cyber-Security-Portfolio
+  baseUrl: Saim-Maqsood-22.github.io/cyber-security-portfolio
   ignorePatterns:
     - private
     - templates
