@@ -40,6 +40,7 @@ Some of my documented work includes:
 
 - [[001 - Network Reconnaissance and Port Analysis]]
 - [[Kerberoasting Attack|Open Research Document]]
+- [[Evidence Register]]
 
 ## 💻 Additional Technical Background
 
