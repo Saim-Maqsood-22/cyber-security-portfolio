@@ -38,11 +38,8 @@ My cybersecurity portfolio documents hands-on exercises, security labs, technica
 
 Some of my documented work includes:
 
-- [[Network Reconnaissance Lab]]
-- [[Windows Security Auditing]]
-- [[Firewall Rules Simulation]]
-- [[SSH Authentication Testing]]
-- [[Kerberoasting Attack Research]]
+- [[001 - Network Reconnaissance and Port Analysis]]
+- [[Kerberoasting Attack|Open Research Document]]
 
 ## 💻 Additional Technical Background
 
