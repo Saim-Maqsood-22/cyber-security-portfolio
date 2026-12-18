@@ -24,7 +24,7 @@ tags:
 Briefly describe what I did to solve the challenge.
 
 1. Downloaded [[digits.bin]]
-2. Uploaded the file to [[#Cyberchef]]
+2. Uploaded the file to the tools used
 3. Retrieved the flag
 
 ## 4. Findings & Results
