@@ -17,7 +17,7 @@ tags:
 
 ## 2. Tools Used
 
-- [[## 8. References]]
+- [[#8. References]]
 
 ## 3. Approach & Methodology
 
