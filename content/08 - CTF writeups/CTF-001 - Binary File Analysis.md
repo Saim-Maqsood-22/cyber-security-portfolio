@@ -17,7 +17,7 @@ tags:
 
 ## 2. Tools Used
 
-- [[#References]]
+- [[## 8. References]]
 
 ## 3. Approach & Methodology
 
@@ -57,7 +57,6 @@ What did I learn from this challenge?
 ## 8. References
 
 - Cyberchef - https://gchq.github.io/CyberChef/
-- 
 
 ---
 
