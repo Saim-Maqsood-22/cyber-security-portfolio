@@ -58,7 +58,7 @@ A collection of documented Capture The Flag (CTF) challenges completed to develo
 - Lessons learned.
 
 **Quick Links:**
-- [[8. CTF Writeups]]
+- [[CTF-001 - Binary File Analysis]]
 
 ---
 
