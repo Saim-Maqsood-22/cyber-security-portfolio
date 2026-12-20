@@ -49,15 +49,6 @@ Investigating locally exposed TCP services, identifying listening ports, and ass
 
 A collection of documented Capture The Flag (CTF) challenges completed to develop practical cybersecurity skills, problem-solving techniques, and technical understanding.
 
-**Areas of practice:**
-- Network reconnaissance and enumeration.
-- Linux and Windows fundamentals.
-- Web application security.
-- Cryptography and encoding.
-- File analysis and information extraction.
-- Authentication and access control.
-- Vulnerability identification and exploitation in authorized labs.
-
 **Each writeup documents:**
 - Challenge overview and objectives.
 - Tools and techniques used.
@@ -67,7 +58,7 @@ A collection of documented Capture The Flag (CTF) challenges completed to develo
 - Lessons learned.
 
 **Quick Links:**
-- [[CTF Writeups]]
+- [[8. CTF Writeups]]
 
 ---
 
@@ -97,11 +88,11 @@ Understanding Kerberoasting, an attack technique targeting Kerberos service tick
 
 ## 🧰 Tools & Technologies
 
-| Tool | Purpose |  |
-|---|---|---|
-| Nmap | Network discovery and port scanning |  |
-| PowerShell | Windows system investigation |  |
-| Wireshark | Network traffic analysis |  |
+| Tool | Purpose |
+|---|---|
+| Nmap | Network discovery and port scanning
+| PowerShell | Windows system investigation
+| Wireshark | Network traffic analysis
 
 ---
 
