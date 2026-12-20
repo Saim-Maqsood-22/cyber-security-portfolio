@@ -1,0 +1,32 @@
+name: Update Homepage Date
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - '.github/workflows/**'
+
+permissions:
+  contents: write
+
+jobs:
+  update-date:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update "Last updated:" date
+        run: |
+          TODAY=$(date -u +"%B %-d, %Y")  # e.g., December 20, 2026
+          # For YYYY-MM-DD instead, use: TODAY=$(date -u +"%Y-%m-%d")
+          sed -i -E "s/Last updated on: .*/Last updated on: $TODAY/" index.md
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet; then
+            git add index.md
+            git commit -m "chore: update homepage date [skip ci]"
+            git push
+          fi
