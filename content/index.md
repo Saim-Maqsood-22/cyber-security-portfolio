@@ -103,10 +103,9 @@ Understanding Kerberoasting, an attack technique targeting Kerberos service tick
 | Professional Profile | [[About Me]]
 | Security Research | [[01 - Security Research]]
 | Practical Labs | [[02 - Practical Labs]]
-| CTF Writeups | [[08 - CTF writeups]]
-| Security Findings | [[03 - Security Findings]]
 | Projects & Case Studies | [[04 - Projects]]
 | Evidence & Screenshots | [[05 - Evidence & Screenshots]]
+| CTF Writeups | [[08 - CTF writeups]]
 
 ---
 
