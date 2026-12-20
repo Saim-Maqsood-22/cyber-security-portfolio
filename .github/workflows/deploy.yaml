@@ -1,3 +1,4 @@
+
 name: Deploy Quartz site to GitHub Pages
 
 on:
@@ -12,33 +13,102 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v7
+      - name: Checkout repository
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
         with:
-          node-version: 22
-      - run: npm ci
-      - run: npx quartz plugin install
-      - run: npx quartz build
-      - uses: actions/upload-pages-artifact@v5
+          node-version: 24
+
+      - name: Update homepage date when Markdown is added
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && \
+             [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+
+            ADDED=$(git diff --name-only --diff-filter=A \
+              "$BEFORE" "$AFTER" -- content/ | grep -Ei '\.md$' || true)
+
+            if [ -n "$ADDED" ]; then
+              DATE=$(TZ=Asia/Dubai date +"%d %B %Y")
+
+              python3 - "$DATE" <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+
+          homepage = Path("content/index.md")
+          content = homepage.read_text(encoding="utf-8")
+
+          updated = re.sub(
+              r"(?m)^\*Last updated:.*\* <!-- AUTO_UPDATE_DATE -->$",
+              f"*Last updated: {sys.argv[1]}* <!-- AUTO_UPDATE_DATE -->",
+              content
+          )
+
+          if updated == content:
+              raise SystemExit("ERROR: Date marker not found in content/index.md")
+
+          homepage.write_text(updated, encoding="utf-8")
+          print(f"Homepage date updated: {sys.argv[1]}")
+          PY
+            else
+              echo "No newly added Markdown files detected."
+            fi
+          fi
+
+      - name: Cache dependencies
+        uses: actions/cache@v5
+        with:
+          path: ~/.npm
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+
+      - name: Cache Quartz plugins
+        uses: actions/cache@v5
+        with:
+          path: .quartz/plugins
+          key: ${{ runner.os }}-plugins-${{ hashFiles('quartz.lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-plugins-
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Quartz plugins
+        run: npx quartz plugin install
+
+      - name: Build Quartz
+        run: npx quartz build
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v4
