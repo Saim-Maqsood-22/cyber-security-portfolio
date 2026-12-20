@@ -4,7 +4,7 @@ title: Dashboard
 
 ### Saim Maqsood | Security Research & Practical Labs
 
-> Building practical cybersecurity knowledge through authorized security testing, technical research, and evidence-based documentation.
+> Building practical cybersecurity knowledge through authorized security testing, technical research, CTF challenges, and evidence-based documentation.
 
 ---
 
@@ -14,6 +14,7 @@ title: Dashboard
 |---|---|
 | Security Research | Attack techniques, vulnerabilities, threat analysis |
 | Practical Labs | Network reconnaissance and security testing |
+| CTF Writeups | Challenge walkthroughs, techniques and lessons learned |
 | Security Findings | Vulnerabilities and misconfigurations |
 | Tools & Technologies | Nmap, Wireshark, PowerShell, Linux |
 | Evidence Management | Screenshots, logs and terminal outputs |
@@ -24,7 +25,7 @@ title: Dashboard
 
 ### 01. Network Reconnaissance & Port Analysis
 
-**Status:** Complete
+**Status:** Complete  
 **Environment:** Windows 11  
 **Tools:** Nmap, PowerShell
 
@@ -41,6 +42,32 @@ Investigating locally exposed TCP services, identifying listening ports, and ass
 **Quick Links:**
 - [[001 - Network Reconnaissance and Port Analysis]]
 - [[Evidence Register]]
+
+---
+
+## 🏁 CTF Writeups
+
+A collection of documented Capture The Flag (CTF) challenges completed to develop practical cybersecurity skills, problem-solving techniques, and technical understanding.
+
+**Areas of practice:**
+- Network reconnaissance and enumeration.
+- Linux and Windows fundamentals.
+- Web application security.
+- Cryptography and encoding.
+- File analysis and information extraction.
+- Authentication and access control.
+- Vulnerability identification and exploitation in authorized labs.
+
+**Each writeup documents:**
+- Challenge overview and objectives.
+- Tools and techniques used.
+- Investigation methodology.
+- Commands and relevant outputs.
+- Solution and key findings.
+- Lessons learned.
+
+**Quick Links:**
+- [[CTF Writeups]]
 
 ---
 
@@ -70,13 +97,11 @@ Understanding Kerberoasting, an attack technique targeting Kerberos service tick
 
 ## 🧰 Tools & Technologies
 
-| Tool | Purpose | Documentation |
+| Tool | Purpose |  |
 |---|---|---|
-| Nmap | Network discovery and port scanning | [[Nmap]] |
-| PowerShell | Windows system investigation | [[PowerShell]] |
-| Wireshark | Network traffic analysis | [[Wireshark]] |
-| Linux Tools | Linux security investigation | [[Linux Tools]] |
-| Burp Suite | Web application security testing | [[Burp Suite]] |
+| Nmap | Network discovery and port scanning |  |
+| PowerShell | Windows system investigation |  |
+| Wireshark | Network traffic analysis |  |
 
 ---
 
@@ -85,16 +110,13 @@ Understanding Kerberoasting, an attack technique targeting Kerberos service tick
 | Section | Navigation |
 |---|---|
 | Professional Profile | [[About Me]] |
-| Certifications | [[Certifications]] |
 | Skills & Technologies | [[Skills & Technologies]] |
-| Security Research | [[02 - Security Research]] |
-| Practical Labs | [[03 - Practical Labs]] |
-| Security Findings | [[04 - Security Findings]] |
-| Tools & Technologies | [[05 - Tools & Technologies]] |
-| Projects & Case Studies | [[06 - Projects]] |
-| Evidence & Screenshots | [[07 - Evidence & Screenshots]] |
-| References | [[08 - References]] |
-| Templates | [[09 - Templates]] |
+| Security Research | [[01 - Security Research]] |
+| Practical Labs | [[02 - Practical Labs]] |
+| CTF Writeups | [[CTF Writeups]] |
+| Security Findings | [[03 - Security Findings]] |
+| Projects & Case Studies | [[04 - Projects]] |
+| Evidence & Screenshots | [[05 - Evidence & Screenshots]] |
 
 ---
 
@@ -123,9 +145,9 @@ Evidence handling principles:
 
 ## 🎯 Current Learning Objectives
 
-- [ ] Complete network reconnaissance documentation.
-- [ ] Investigate the services discovered during localhost scanning.
-- [ ] Complete Kerberoasting attack research.
+- [x] Complete network reconnaissance documentation.
+- [x] Investigate the services discovered during localhost scanning.
+- [x] Complete Kerberoasting attack research.
 - [ ] Learn Active Directory security fundamentals.
 - [ ] Develop practical vulnerability assessment skills.
 - [ ] Build incident analysis and detection knowledge.
@@ -144,4 +166,5 @@ Evidence handling principles:
 ---
 
 *Cybersecurity Portfolio | Saim Maqsood*
-*Last updated: 12 December 2026*
+
+*Last updated: 20 December 2026*
