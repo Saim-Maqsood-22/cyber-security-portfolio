@@ -155,5 +155,3 @@ Evidence handling principles:
 ---
 
 *Cybersecurity Portfolio | Saim Maqsood*
-
-*Last updated: 28 December 2026* <!-- AUTO_UPDATE_DATE -->

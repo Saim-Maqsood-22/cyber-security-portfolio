@@ -31,45 +31,6 @@ jobs:
         with:
           node-version: 24
 
-      - name: Update homepage date when Markdown is added
-        env:
-          BEFORE: ${{ github.event.before }}
-          AFTER: ${{ github.sha }}
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = "push" ] && \
-             [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
-
-            ADDED=$(git diff --name-only --diff-filter=A \
-              "$BEFORE" "$AFTER" -- content/ | grep -Ei '\.md$' || true)
-
-            if [ -n "$ADDED" ]; then
-              DATE=$(TZ=Asia/Dubai date +"%d %B %Y")
-
-              python3 - "$DATE" <<'PY'
-          from pathlib import Path
-          import re
-          import sys
-
-          homepage = Path("content/index.md")
-          content = homepage.read_text(encoding="utf-8")
-
-          updated = re.sub(
-              r"(?m)^\*Last updated:.*\* <!-- AUTO_UPDATE_DATE -->$",
-              f"*Last updated: {sys.argv[1]}* <!-- AUTO_UPDATE_DATE -->",
-              content
-          )
-
-          if updated == content:
-              raise SystemExit("ERROR: Date marker not found in content/index.md")
-
-          homepage.write_text(updated, encoding="utf-8")
-          print(f"Homepage date updated: {sys.argv[1]}")
-          PY
-            else
-              echo "No newly added Markdown files detected."
-            fi
-          fi
-
       - name: Cache dependencies
         uses: actions/cache@v5
         with:
