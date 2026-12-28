@@ -137,7 +137,7 @@ Evidence handling principles:
 - [x] Complete network reconnaissance documentation.
 - [x] Investigate the services discovered during localhost scanning.
 - [x] Complete Kerberoasting attack research.
-- [ ] Learn Active Directory security fundamentals.
+- [X] Learn Active Directory security fundamentals.
 - [ ] Develop practical vulnerability assessment skills.
 - [ ] Build incident analysis and detection knowledge.
 - [ ] Prepare for CompTIA Security+ SY0-801.
@@ -156,4 +156,4 @@ Evidence handling principles:
 
 *Cybersecurity Portfolio | Saim Maqsood*
 
-*Last updated: 20 December 2026*
+*Last updated: 20 December 2026* <!-- AUTO_UPDATE_DATE -->
