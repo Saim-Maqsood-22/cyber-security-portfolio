@@ -59,6 +59,7 @@ A collection of documented Capture The Flag (CTF) challenges completed to develo
 
 **Quick Links:**
 - [[CTF-001 - Binary File Analysis]]
+- [[CTF-002 - PDF Metadata Analysis]]
 
 ---
 
